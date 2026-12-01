@@ -1,7 +1,6 @@
-## 안녕하세요, 김시연입니다
-이화여자대학교 통계학과 석사과정 | 데이터 분석·예측 모델링에 관심이 있습니다.
 
-🔗 Portfolio: https://siyeonkim12.github.io
+### 🔗 Portfolio: 
+https://siyeonkim12.github.io
 
 ### 🛠 Skills
 Python · R · SQL · LLM API
